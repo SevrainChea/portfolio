@@ -82,14 +82,26 @@ const portfolio = {
 
   experiences: [
     {
+      title: "Founding Engineer",
+      company: "Trame Labs",
+      contract: "Full-Time",
+      dates: "2026",
+      duration: "3 months",
+      positions: [],
+      description:
+        "Founding engineer at a data platform for finance teams, based at Station F in Paris. I built the data ingestion layer, with connectors to accounting software and ETL pipelines on dlt, and the first features for exploring that data: click any figure to break it down and trace where it comes from.",
+      stack: ["Python", "dlt"],
+      companyLink: "https://trame-labs.com/",
+    },
+    {
       title: "Head of Engineering",
       company: "Mayday",
       contract: "Full-Time",
-      dates: "2021 — Present",
+      dates: "2021 — 2026",
       duration: "5 yrs",
       positions: ["Founding Engineer", "Senior Engineer", "Tech Lead"],
       description:
-        "Founding engineer through the €7M-ARR acquisition by USU GmbH in September 2025, building out the engineering team to eight along the way. I built the real-time collaborative editor on Y.js, rebuilt the notification system on RabbitMQ, and shipped the single- and multi-tenant database architecture and the LMS product. These days I'm moving the team onto agentic AI coding, and I still write code about half the week.",
+        "Founding engineer through the €7M-ARR acquisition by USU GmbH in September 2025, building out the engineering team to eight along the way. I built the real-time collaborative editor on Y.js, rebuilt the notification system on RabbitMQ, and shipped the single- and multi-tenant database architecture and the LMS product. In my last year I moved the team onto agentic AI coding, and I kept writing code about half the week.",
       stack: [
         "Vue 3",
         "Nuxt",
